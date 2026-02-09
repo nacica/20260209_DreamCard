@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>夢実現カード</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="view-mode" class="mode active">
+    <div id="card-display">
+      <p id="card-title"></p>
+      <p id="card-desc"></p>
+    </div>
+    <p id="card-counter"></p>
+    <p id="no-cards" style="display:none">カードがありません。<br>編集モードで追加してください。</p>
+  </div>
+
+  <div id="edit-mode" class="mode">
+    <div id="card-form">
+      <input id="input-title" placeholder="目標タイトル">
+      <textarea id="input-desc" placeholder="詳細"></textarea>
+      <button id="btn-save">保存</button>
+      <button id="btn-cancel" style="display:none">キャンセル</button>
+    </div>
+    <div id="card-list"></div>
+  </div>
+
+  <div id="stats-mode" class="mode">
+    <div id="stats-summary"></div>
+    <div id="stats-list"></div>
+  </div>
+
+  <nav>
+    <button class="nav-btn active" data-mode="view">閲覧</button>
+    <button class="nav-btn" data-mode="edit">編集</button>
+    <button class="nav-btn" data-mode="stats">統計</button>
+  </nav>
+
+  <script src="https://unpkg.com/dexie@3/dist/dexie.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

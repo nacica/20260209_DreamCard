@@ -1,0 +1,35 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, sans-serif; background: #1a1a2e; color: #eee; min-height: 100vh; min-height: 100dvh; }
+
+nav { display: flex; background: #16213e; position: fixed; bottom: 0; width: 100%; z-index: 10; padding-bottom: env(safe-area-inset-bottom); }
+.nav-btn { flex: 1; padding: 12px; background: none; border: none; color: #888; font-size: 14px; cursor: pointer; }
+.nav-btn.active { color: #e94560; border-top: 2px solid #e94560; }
+
+.mode { display: none; padding: 16px; padding-bottom: 70px; min-height: 100vh; min-height: 100dvh; }
+.mode.active { display: block; }
+
+/* View */
+#view-mode.active { display: flex; justify-content: center; align-items: center; flex-direction: column; padding: 0 0 70px; }
+#card-display { background: linear-gradient(135deg, #0f3460, #533483); border-radius: 20px; padding: 40px 24px; margin: 20px; width: calc(100% - 40px); max-width: 400px; min-height: 60dvh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+#card-title { font-size: 24px; font-weight: bold; margin-bottom: 20px; }
+#card-desc { font-size: 16px; color: #ccc; line-height: 1.6; }
+#card-counter { margin-top: 12px; color: #666; font-size: 12px; }
+#no-cards { color: #666; text-align: center; padding: 20px; }
+
+/* Edit */
+#card-form input, #card-form textarea { width: 100%; padding: 12px; margin-bottom: 8px; background: #16213e; border: 1px solid #333; border-radius: 8px; color: #eee; font-size: 16px; }
+#card-form textarea { height: 100px; resize: vertical; }
+#card-form button { padding: 10px 20px; background: #e94560; border: none; border-radius: 8px; color: #fff; font-size: 16px; cursor: pointer; margin-right: 8px; }
+#btn-cancel { background: #333 !important; }
+.card-item { background: #16213e; border-radius: 8px; padding: 12px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+.card-item-text { flex: 1; }
+.card-item-title { font-weight: bold; margin-bottom: 4px; }
+.card-item-desc { font-size: 13px; color: #888; }
+.card-item-actions button { background: none; border: none; color: #888; font-size: 20px; cursor: pointer; padding: 4px 8px; }
+
+/* Stats */
+#stats-summary { background: #16213e; border-radius: 8px; padding: 16px; margin-bottom: 16px; text-align: center; }
+#stats-summary h2 { font-size: 36px; color: #e94560; }
+#stats-summary p { color: #888; margin-top: 4px; }
+.stat-item { background: #16213e; border-radius: 8px; padding: 12px; margin-bottom: 8px; display: flex; justify-content: space-between; }
+.stat-count { color: #e94560; font-weight: bold; font-size: 18px; }

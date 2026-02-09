@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\\\Users\\\\USER\\\\Desktop\\\\0209夢実現カード\"\" | find \"icon \")"
+    ]
+  }
+}
